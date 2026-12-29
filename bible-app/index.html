@@ -3,6 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-01PCV1FC2H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-01PCV1FC2H');
+  // Which version people download
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-app]');
+    if (a) gtag('event', 'app_download', {platform: a.dataset.app});
+  });
+</script>
 <title>Diana’s Bible Reading App</title>
 <meta name="description" content="A free Bible reading plan for Windows and Mac. Every session ends at the end of a chapter, and the app keeps your place and your notes.">
 <link rel="canonical" href="https://prdamrican.github.io/distribution/bible-app/">
@@ -56,7 +68,7 @@ footer{margin-top:70px;padding:30px 0 50px;border-top:1px solid var(--line);colo
   <p class="name">Diana’s Bible Reading App</p>
   <h1>Read the Bible, 20&nbsp;minutes at a time</h1>
   <p class="lead">Pick a reading plan, and the app divides it into short sessions that always end at the end of a chapter. It keeps your place, so you can open it and start reading.</p>
-  <div class="go"><a href="https://github.com/PrdAmrican/distribution/raw/main/bible-app/Dianas%20Bible%20Reading%20App%20for%20Windows.zip">Download for Windows</a><a href="https://github.com/PrdAmrican/distribution/raw/main/bible-app/Dianas%20Bible%20Reading%20App%20for%20Mac.zip">Download for Mac</a></div>
+  <div class="go"><a data-app="Windows" href="https://github.com/PrdAmrican/distribution/raw/main/bible-app/Dianas%20Bible%20Reading%20App%20for%20Windows.zip">Download for Windows</a><a data-app="Mac" href="https://github.com/PrdAmrican/distribution/raw/main/bible-app/Dianas%20Bible%20Reading%20App%20for%20Mac.zip">Download for Mac</a></div>
   <p>Free for everyone. No ads and no account.</p>
   <p class="phone" style="margin-top:12px">On your phone? The app runs on a computer. <a href="mailto:?subject=Bible%20reading%20app&body=https%3A%2F%2Fprdamrican.github.io%2Fdistribution%2Fbible-app%2F">Email yourself this page</a> to download it there.</p>
 </div></header>
@@ -71,5 +83,5 @@ footer{margin-top:70px;padding:30px 0 50px;border-top:1px solid var(--line);colo
     <div><h2>Installing it</h2><p>Unzip the download and follow “Read me first”. Windows or Mac will warn you once that the app isn’t from a registered company. The instructions show what to click.</p></div>
   </section>
 </main>
-<footer><div class="w"><p>Questions or ideas? Write to <a href="mailto:support@cbnlogger.com?subject=%5BBible%20App%5D%20">support@cbnlogger.com</a> with “Bible App” in the subject.</p></div></footer>
+<footer><div class="w"><p>Questions or ideas? Write to <a href="mailto:support@cbnlogger.com?subject=%5BBible%20App%5D%20">support@cbnlogger.com</a> with “Bible App” in the subject.</p><p style="margin-top:10px">This web page uses Google Analytics, which sets cookies, to count visits and downloads. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses this data</a>. The app itself has no analytics.</p></div></footer>
 </body></html>
