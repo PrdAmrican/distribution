@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-01PCV1FC2H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-01PCV1FC2H');
+  // Which version people download
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-app]');
+    if (a) gtag('event', 'app_download', {app: 'DiskPilot', platform: a.dataset.app});
+  });
+</script>
+<title>DiskPilot</title>
+<meta name="description" content="A free two-panel file manager for the Amiga, Windows and Linux. Opens Amiga disk images and archives (.adf, .dms, .lha, .lzx) on your PC.">
+<link rel="canonical" href="https://prdamrican.github.io/distribution/diskpilot/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DiskPilot">
+<meta property="og:title" content="DiskPilot: a two-panel file manager for Amiga, Windows and Linux">
+<meta property="og:description" content="Free to use. Opens Amiga disk images and archives on your PC, and reads and writes real floppies with a Greaseweazle.">
+<meta property="og:url" content="https://prdamrican.github.io/distribution/diskpilot/">
+<meta property="og:image" content="https://prdamrican.github.io/distribution/diskpilot/facebook-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DiskPilot showing the contents of an Amiga disk image, next to the words Two-panel file manager for Amiga, Windows and Linux">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#6688bb">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--grey:#aaaaaa;--blue:#6688bb;--deep:#3f5f93;--ink:#000;--paper:#fff;--soft:#2b2b2b}
+*{box-sizing:border-box;margin:0}
+body{background:var(--grey);color:var(--ink);font:400 18px/1.55 system-ui,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.bar,.btn,.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+img{max-width:100%;height:auto;display:block}
+
+/* screen title bar, like the program's menu bar */
+.bar{background:var(--paper);border-bottom:3px solid var(--ink);position:sticky;top:0;z-index:5}
+.bar .w{display:flex;align-items:center;gap:22px;height:48px;overflow-x:auto;white-space:nowrap}
+.bar b{font-size:1.25rem;margin-right:auto}
+.bar a{color:var(--ink);text-decoration:none;font-weight:500}
+.bar a:first-letter{text-decoration:underline}
+.bar a:hover{background:var(--ink);color:var(--paper)}
+
+.top{padding:56px 0 64px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 48px;align-items:end}
+.hero figure{grid-column:1/-1;margin-top:28px}
+h1{font-size:clamp(3rem,9vw,5.6rem);line-height:1;font-weight:700;letter-spacing:-.02em}
+.tag{font:500 clamp(1.25rem,2.6vw,1.6rem)/1.3 "IBM Plex Mono",monospace;margin:18px 0 16px}
+.lead{max-width:34em}
+
+/* Workbench-style gadgets: light top-left edge, dark bottom-right */
+.go{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}
+.btn{display:inline-flex;flex-direction:column;background:var(--grey);color:var(--ink);text-decoration:none;padding:10px 18px 9px;
+  border:2px solid;border-color:var(--paper) var(--ink) var(--ink) var(--paper);font-weight:700;font-size:1.05rem;line-height:1.25}
+.btn small{font-weight:500;font-size:.78rem;opacity:.8}
+.btn:hover{background:var(--blue);color:var(--paper)}
+.btn:active{border-color:var(--ink) var(--paper) var(--paper) var(--ink)}
+a:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
+.ver{font-size:.95rem;color:var(--soft)}
+.ver a{color:inherit}
+.phone{display:none;margin-top:12px;font-size:.95rem}
+
+.shot{border:3px solid var(--ink);background:var(--ink)}
+.cap{font-size:.9rem;color:var(--soft);margin-top:10px}
+
+/* sections */
+.band{background:var(--blue);color:var(--paper);padding:64px 0}
+.band a{color:var(--paper)}
+.part{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:48px;align-items:center}
+.part+.part{margin-top:72px}
+.part.flip{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.part.flip .txt{order:2}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);line-height:1.15;margin-bottom:14px;font-weight:700}
+.txt p+p{margin-top:12px}
+.band .cap{color:#e9eef7}
+code,kbd{font:500 .92em "IBM Plex Mono",monospace;background:rgba(255,255,255,.55);padding:1px 5px}
+.band code,.band kbd{background:rgba(0,0,0,.22)}
+
+.more{padding:64px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px;margin-top:26px}
+.grid h3{font-size:1.1rem;margin-bottom:6px;padding-bottom:4px;border-bottom:2px solid var(--ink)}
+
+.inst{background:var(--paper);padding:64px 0}
+.inst .grid{gap:36px 48px}
+.inst ol,.inst ul{padding-left:1.25em}
+.inst li+li{margin-top:6px}
+.inst .note{margin-top:28px;max-width:52em;font-size:.95rem}
+
+footer{background:var(--ink);color:#ddd;padding:36px 0 48px;font-size:.95rem}
+footer a{color:#fff}
+footer p+p{margin-top:6px}
+
+@media (max-width:860px){
+  .hero,.part,.part.flip{grid-template-columns:1fr;gap:28px}
+  .part.flip .txt{order:0}
+  .top{padding-top:36px}
+}
+@media (pointer:coarse) and (max-width:700px){ .phone{display:block} }
+@media (max-width:520px){ .bar a:not(:first-of-type){display:none} }
+</style>
+</head>
+<body>
+
+<nav class="bar" aria-label="Sections">
+  <div class="w">
+    <b>DiskPilot</b>
+    <a href="#download">Download</a>
+    <a href="#features">Features</a>
+    <a href="#install">Install</a>
+  </div>
+</nav>
+
+<header class="top" id="download">
+  <div class="w hero">
+    <div>
+      <h1>DiskPilot</h1>
+      <p class="tag">Two-panel file manager for Amiga, Windows and Linux</p>
+      <p class="lead">Copy, move and tidy files with two folders side by side, driven by the keyboard or the mouse.
+        On a PC it opens Amiga disk images and archives like ordinary folders, and reads and writes real floppies with a Greaseweazle.</p>
+    </div>
+    <div>
+      <div class="go">
+        <a class="btn" data-app="windows" href="DiskPilot-Windows.zip" download>Windows <small>.zip · Windows 10 and 11</small></a>
+        <a class="btn" data-app="linux" href="DiskPilot-Linux.tar.gz" download>Linux <small>.tar.gz · x86-64</small></a>
+        <a class="btn" data-app="amiga-adf" href="DiskPilot-Amiga.adf" download>Amiga disk <small>.adf · write to a floppy</small></a>
+        <a class="btn" data-app="amiga-zip" href="DiskPilot-Amiga.zip" download>Amiga files <small>.zip · for a hard drive</small></a>
+      </div>
+      <p class="ver">Version 0.25 · free to use · <a href="#install">how to install</a></p>
+      <p class="phone">DiskPilot runs on a computer, not a phone. Open this page on your computer to download it.</p>
+    </div>
+    <figure>
+      <a href="screenshot-pc.png"><img class="shot" src="screenshot-pc.png" width="1197" height="454"
+           alt="DiskPilot on Linux. On the left, a drives panel. In the middle, the contents of the Amiga disk image Projects.adf. On the right, the Documents folder."></a>
+      <figcaption class="cap">On Linux, with an Amiga disk image open in the left panel.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="band" id="features">
+  <div class="w">
+    <div class="part">
+      <div class="txt">
+        <h2>Amiga disks on your PC</h2>
+        <p>Press Return on an <code>.adf</code>, <code>.dms</code>, <code>.lha</code> or <code>.lzx</code> file and it opens like a folder.
+          Copy files out of it, or copy new ones into an <code>.adf</code>, with their Amiga file notes and protection bits kept.</p>
+        <p>With a <a href="https://github.com/keirf/greaseweazle">Greaseweazle</a> plugged in, the Disk menu reads a real Amiga floppy into an <code>.adf</code> file, or writes one back to a floppy.</p>
+      </div>
+      <figure>
+        <a href="screenshot-menu.png"><img class="shot" src="screenshot-menu.png" width="700" height="300"
+             alt="The Disk menu open in DiskPilot, with Disk tools, Volume information, Rename volume, Read floppy to .adf, Write .adf to floppy and New .adf image."></a>
+        <figcaption class="cap">The Disk menu, with the floppy tools.</figcaption>
+      </figure>
+    </div>
+    <div class="part flip">
+      <div class="txt">
+        <h2>Made on the Amiga</h2>
+        <p>DiskPilot started on AmigaOS 3.x, and it still runs there: in a Shell window, or in its own window on the Workbench screen.</p>
+        <p>It has an ARexx port, too, so scripts can drive it.</p>
+      </div>
+      <figure>
+        <a href="screenshot-amiga.png"><img class="shot" src="screenshot-amiga.png" width="720" height="450"
+             alt="DiskPilot on the Amiga, showing the Work: volume on the left and the Work:Music drawer on the right."></a>
+        <figcaption class="cap">On the Amiga, in a Shell window.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="more">
+  <div class="w">
+    <h2>What it does</h2>
+    <div class="grid">
+      <div><h3>Two panels and a drives list</h3><p>Two folders side by side, or one when you want room. A narrow panel on the left lists your drives, USB sticks and Amiga volumes.</p></div>
+      <div><h3>Keys you already know</h3><p>F3 view, F5 copy, F6 move, F7 new folder, F8 delete. Space tags files, Tab switches panels. Pull-down menus have everything else.</p></div>
+      <div><h3>Sort by any column</h3><p>Click Name, Size or Date to sort by it; click again to reverse the order.</p></div>
+      <div><h3>Keeps up by itself</h3><p>Panels refresh when files change, and the drives list updates when a disk or stick comes or goes.</p></div>
+      <div><h3>Find, compare, pack</h3><p>Find files by name or text, even inside disk images. Compare two folders. Pack files into a new <code>.lha</code>.</p></div>
+      <div><h3>Window or text</h3><p>Each PC download has a window version and a text version for a terminal. Same keys in both, and on the Amiga.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="inst" id="install">
+  <div class="w">
+    <h2>Installing</h2>
+    <div class="grid">
+      <div>
+        <h3>Windows</h3>
+        <ol>
+          <li>Unzip <code>DiskPilot-Windows.zip</code>.</li>
+          <li>Run <code>DiskPilot.exe</code>. There is no installer; put the folder wherever you like.</li>
+        </ol>
+        <p style="margin-top:10px">Windows may say <i>“Windows protected your PC”</i> because DiskPilot isn't signed with a paid certificate.
+          Click <b>More info</b>, then <b>Run anyway</b>. It doesn't mean a virus was found.</p>
+      </div>
+      <div>
+        <h3>Linux</h3>
+        <ol>
+          <li>Unpack <code>DiskPilot-Linux.tar.gz</code>.</li>
+          <li>In a terminal in that folder, run <code>sh install.sh</code>. It adds DiskPilot to your applications menu.</li>
+        </ol>
+        <p style="margin-top:10px">Or run <code>./diskpilot</code> straight from the folder. If it won't start, run <code>chmod +x diskpilot diskpilot-text</code> first.</p>
+      </div>
+      <div>
+        <h3>Amiga</h3>
+        <ul>
+          <li><b>Floppy:</b> write <code>DiskPilot-Amiga.adf</code> to a disk, boot Workbench and open it.</li>
+          <li><b>Hard drive or emulator:</b> unzip <code>DiskPilot-Amiga.zip</code> and copy the drawer across.</li>
+          <li>Double-click <b>Install-DiskPilot</b>. It copies DiskPilot to your System drawer and adds a <code>DP</code> command for the Shell.</li>
+        </ul>
+        <p style="margin-top:10px">Needs AmigaOS 3.0 or newer and a 68020 or better (an A1200, for example).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <p>DiskPilot © Aaron Bond. Free to use.</p>
+    <p>Questions or ideas: <a href="mailto:cyberlink@qwkslva.com?subject=DiskPilot">cyberlink@qwkslva.com</a> · <a href="https://www.qwkslva.com/software.html">qwkslva.com/software</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

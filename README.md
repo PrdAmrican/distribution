@@ -3,5 +3,6 @@
 | Folder | Software |
 | --- | --- |
 | [bible-app](bible-app) | Diana's Bible Reading App for Windows and Mac |
+| [diskpilot](diskpilot) | DiskPilot file manager for Amiga, Windows and Linux |
 
 The apps read their update files from here, so please don't rename or move the folders.
