@@ -8,7 +8,7 @@ On a PC it opens Amiga disk images and archives (`.adf`, `.dms`, `.lha`,
 
 Web page: **https://prdamrican.github.io/distribution/diskpilot/**
 
-## Download (version 0.27)
+## Download (version 0.28)
 
 - **[Windows](https://github.com/PrdAmrican/distribution/raw/main/diskpilot/DiskPilot-Windows.zip)** (Windows 10 and 11)
 - **[Linux](https://github.com/PrdAmrican/distribution/raw/main/diskpilot/DiskPilot-Linux.tar.gz)** (x86-64)

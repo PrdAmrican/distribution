@@ -1,6 +1,6 @@
 {
-  "version": "0.27",
+  "version": "0.28",
   "date": "29.12.2026",
   "page": "https://prdamrican.github.io/distribution/diskpilot/",
-  "notes": "- Checksums (Ctrl-Z): CRC32, MD5 and SHA-1 of a file, also inside disk images; compare with one you paste; lists for several files, saved as checksums.md5 or .sha1.\n- Disk names: point Settings at a folder of DAT files (TOSEC and the like) and DiskPilot names the disk images it knows, and can rename them.\n- Windows and Linux: search Aminet, read the readmes and download straight into a panel (Disk tools, or the Disk menu)."
+  "notes": "- About has a \"What's new\" button (also in the Project menu) that lists what every version changed.\n- .adz disk images (gzip-packed .adf, also .adf.gz) open like .dms: browse, copy files out, and unpack to an .adf with the disk tools.\n- .hdf hard disk images open too: each partition is a directory (DH0, DH1 ...), and single-partition images open straight away. OFS and FFS partitions can be read; others say which file system they have.\n- Rename by pattern (Shift-F6): #?.mod to mod.#?, or..."
 }
