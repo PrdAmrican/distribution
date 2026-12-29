@@ -1,6 +1,6 @@
 {
-  "version": "0.26",
+  "version": "0.27",
   "date": "29.12.2026",
   "page": "https://prdamrican.github.io/distribution/diskpilot/",
-  "notes": "- Windows and Linux: deleting moves files to the Recycle Bin or Trash, so they can be put back. \"Delete for good\" is still there.\n- Windows and Linux: Ctrl-Q starts disk images in an emulator (WinUAE or FS-UAE, or your own command), up to four disks at once.\n- Windows and Linux: DiskPilot tells you when a new version is out (once a day; can be switched off in Settings, or checked from the Project menu).\n- About shows the download page."
+  "notes": "- Checksums (Ctrl-Z): CRC32, MD5 and SHA-1 of a file, also inside disk images; compare with one you paste; lists for several files, saved as checksums.md5 or .sha1.\n- Disk names: point Settings at a folder of DAT files (TOSEC and the like) and DiskPilot names the disk images it knows, and can rename them.\n- Windows and Linux: search Aminet, read the readmes and download straight into a panel (Disk tools, or the Disk menu)."
 }
