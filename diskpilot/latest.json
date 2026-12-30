@@ -1,6 +1,6 @@
 {
-  "version": "0.30",
+  "version": "0.31",
   "date": "29.12.2026",
   "page": "https://prdamrican.github.io/distribution/diskpilot/",
-  "notes": "- Windows and Linux window versions: F3 on a picture shows it in the window, fitted to it; Left and Right go through the other pictures in the panel. IFF ILBM (also HAM, Extra Half-Brite, 24-bit, shown with the Amiga's pixel shape), PNG, GIF and BMP, also inside disk images and archives. JPEG pictures open in the system's picture viewer."
+  "notes": "- Aminet has a shortcut key: Shift-F9.\n- The Aminet results start with a search line: Return on it starts a new search without leaving the results.\n- Aminet shows 50 results at a time; when there are more, the last line of the list gets the next 50 and adds them to the bottom."
 }
