@@ -1,6 +1,6 @@
 {
-  "version": "0.33",
+  "version": "0.34",
   "date": "30.12.2026",
   "page": "https://prdamrican.github.io/distribution/diskpilot/",
-  "notes": "- Settings > Emulator can browse for the emulator program: it opens the system's file dialog (on Linux zenity, kdialog or yad when one is installed, otherwise DiskPilot's own file list). DiskPilot works out from the name whether it is FS-UAE or WinUAE and starts disks the right way for it. Typing a whole command still works.\n- A printable key card: Project > Key card (or P in the F1 list). On Windows and Linux it opens in the web browser as one page, ready to print; on the Amiga it shows the..."
+  "notes": "- Amiga: printing the key card is its own choice now (Project > Print key card, or P in the F1 list; K there shows the card). Showing the card never prints, and Esc or Close just closes it. Before, a print question came up every time the card closed.\n- Amiga: printing goes through printer.device a line at a time; if the printer takes nothing for 15 seconds (off, or not there), printing stops with a message instead of hanging the machine. Cancel is the default button."
 }
