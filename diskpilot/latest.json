@@ -1,6 +1,6 @@
 {
-  "version": "0.31",
-  "date": "29.12.2026",
+  "version": "0.32",
+  "date": "30.12.2026",
   "page": "https://prdamrican.github.io/distribution/diskpilot/",
-  "notes": "- Aminet has a shortcut key: Shift-F9.\n- The Aminet results start with a search line: Return on it starts a new search without leaving the results.\n- Aminet shows 50 results at a time; when there are more, the last line of the list gets the next 50 and adds them to the bottom."
+  "notes": "- Updates install themselves: \"Update now\" downloads the new version into your Downloads folder, checks it, and puts it in place of the old one; it starts the next time you open DiskPilot. (Before, the button only opened the download page.)"
 }

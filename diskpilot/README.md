@@ -15,7 +15,7 @@ changes.
 
 Web page: **https://prdamrican.github.io/distribution/diskpilot/**
 
-## Download (version 0.31)
+## Download (version 0.32)
 
 - **[Windows](https://github.com/PrdAmrican/distribution/raw/main/diskpilot/DiskPilot-Windows.zip)** (Windows 10 and 11)
 - **[Linux](https://github.com/PrdAmrican/distribution/raw/main/diskpilot/DiskPilot-Linux.tar.gz)** (x86-64)
