@@ -2,9 +2,16 @@
 
 A two-panel file manager for the Amiga, Windows and Linux. Free to use.
 
-On a PC it opens Amiga disk images and archives (`.adf`, `.dms`, `.lha`,
-`.lzx`) like folders, and reads and writes real Amiga floppies with a
+On a PC it opens Amiga disk images (`.adf`, `.dms`, `.adz`), hard disk
+images (`.hdf`) and archives (`.lha`, `.lzx`, `.zip`) like folders, shows
+Amiga IFF pictures, searches and downloads from Aminet, starts disk images
+in WinUAE or FS-UAE, and reads and writes real Amiga floppies with a
 [Greaseweazle](https://github.com/keirf/greaseweazle).
+
+Also: a right-click menu (Shift-F10) with "Extract here", checksums with
+TOSEC disk names, rename by pattern, the Recycle Bin / Trash, and an
+update check. "What's new" in the About window lists every version's
+changes.
 
 Web page: **https://prdamrican.github.io/distribution/diskpilot/**
 

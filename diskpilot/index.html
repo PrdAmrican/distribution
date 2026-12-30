@@ -16,7 +16,7 @@
   });
 </script>
 <title>DiskPilot</title>
-<meta name="description" content="A free two-panel file manager for the Amiga, Windows and Linux. Opens Amiga disk images and archives (.adf, .dms, .lha, .lzx) on your PC.">
+<meta name="description" content="A free two-panel file manager for the Amiga, Windows and Linux. Opens Amiga disk images, hard disk images and archives (.adf, .dms, .adz, .hdf, .lha, .lzx, .zip) on your PC.">
 <link rel="canonical" href="https://prdamrican.github.io/distribution/diskpilot/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DiskPilot">
@@ -124,7 +124,8 @@ footer p+p{margin-top:6px}
       <h1>DiskPilot</h1>
       <p class="tag">Two-panel file manager for Amiga, Windows and Linux</p>
       <p class="lead">Copy, move and tidy files with two folders side by side, driven by the keyboard or the mouse.
-        On a PC it opens Amiga disk images and archives (and .zip files) like ordinary folders, and reads and writes real floppies with a Greaseweazle.</p>
+        On a PC it opens Amiga disk images, hard disk images and archives like ordinary folders, shows Amiga pictures,
+        searches Aminet, and reads and writes real floppies with a Greaseweazle.</p>
     </div>
     <div>
       <div class="go">
@@ -149,7 +150,8 @@ footer p+p{margin-top:6px}
     <div class="part">
       <div class="txt">
         <h2>Amiga disks on your PC</h2>
-        <p>Press Return on an <code>.adf</code>, <code>.dms</code>, <code>.lha</code> or <code>.lzx</code> file and it opens like a folder.
+        <p>Press Return on a disk image (<code>.adf</code>, <code>.dms</code>, <code>.adz</code>), a hard disk image (<code>.hdf</code>,
+          each partition a folder) or an archive (<code>.lha</code>, <code>.lzx</code>, <code>.zip</code>) and it opens like a folder.
           Copy files out of it, or copy new ones into an <code>.adf</code>, with their Amiga file notes and protection bits kept.</p>
         <p>With a <a href="https://github.com/keirf/greaseweazle">Greaseweazle</a> plugged in, the Disk menu reads a real Amiga floppy into an <code>.adf</code> file, or writes one back to a floppy.</p>
       </div>
@@ -171,6 +173,34 @@ footer p+p{margin-top:6px}
         <figcaption class="cap">On the Amiga, in a Shell window.</figcaption>
       </figure>
     </div>
+    <div class="part">
+      <div class="txt">
+        <h2>Right-click for more</h2>
+        <p>Right-click a file, or press Shift-F10, for what you can do with it.
+          An archive or disk image can be extracted into a new folder named after it, here or in the other panel.
+          A disk image can go straight into WinUAE or FS-UAE, or onto a floppy.</p>
+        <p>On the Amiga, where the right button opens the menus, it's Shift-F10.</p>
+      </div>
+      <figure>
+        <a href="screenshot-rightclick.png"><img class="shot" src="screenshot-rightclick.png" width="548" height="454"
+             alt="The right-click menu on the disk image Projects.adf: Open, Extract here, Extract to the other panel, Disk image information, Start in the emulator, Write onto a floppy, then copy, move, rename, delete, checksums and more."></a>
+        <figcaption class="cap">The menu for an Amiga disk image.</figcaption>
+      </figure>
+    </div>
+    <div class="part flip">
+      <div class="txt">
+        <h2>Amiga pictures, as they should look</h2>
+        <p>F3 on a picture shows it in the window, Left and Right go through the others.
+          IFF pictures (even HAM and Extra Half-Brite) are drawn with the Amiga's own pixel shape; PNG, GIF and BMP work too,
+          also straight out of a disk image.</p>
+        <p>In the Windows and Linux window versions.</p>
+      </div>
+      <figure>
+        <a href="screenshot-picture.png"><img class="shot" src="screenshot-picture.png" width="560" height="454"
+             alt="An Amiga IFF picture of coloured balloons over a sunset, shown by DiskPilot, with the caption IFF ILBM, 320x256, 5 planes, Amiga pixels."></a>
+        <figcaption class="cap">An IFF picture, with F3.</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -180,16 +210,19 @@ footer p+p{margin-top:6px}
     <div class="grid">
       <div><h3>Two panels and a drives list</h3><p>Two folders side by side, or one when you want room. A narrow panel on the left lists your drives, USB sticks and Amiga volumes.</p></div>
       <div><h3>Keys you already know</h3><p>F3 view, F5 copy, F6 move, F7 new folder, F8 delete. Space tags files, Tab switches panels. Pull-down menus have everything else.</p></div>
-      <div><h3>Sort by any column</h3><p>Click Name, Size or Date to sort by it; click again to reverse the order.</p></div>
-      <div><h3>Keeps up by itself</h3><p>Panels refresh when files change, and the drives list updates when a disk or stick comes or goes.</p></div>
-      <div><h3>Find, compare, pack</h3><p>Find files by name or text, even inside disk images. Compare two folders. Pack files into a new <code>.lha</code>.</p></div>
+      <div><h3>Disks, hard disks, archives</h3><p><code>.adf</code> (changeable), <code>.dms</code>, <code>.adz</code>, <code>.hdf</code>, <code>.lha</code>, <code>.lzx</code> and <code>.zip</code> open like folders. Make new <code>.adf</code> images and <code>.lha</code> archives.</p></div>
       <div><h3>Straight into an emulator</h3><p>Ctrl-Q starts a disk image in WinUAE or FS-UAE, up to four disks at once.</p></div>
-      <div><h3>Nothing lost by mistake</h3><p>Deleted files go to the Recycle Bin or Trash, and DiskPilot tells you when a new version is out.</p></div>
       <div><h3>Aminet built in</h3><p>Search Aminet, read the readme and download straight into a panel, where an <code>.lha</code> opens like a folder. (Windows and Linux.)</p></div>
       <div><h3>Checksums and disk names</h3><p>CRC32, MD5 and SHA-1 of any file, even inside a disk image. Point it at TOSEC lists and it names your disk images.</p></div>
-      <div><h3>Right-click for more</h3><p>Right-click any file for what you can do with it: extract an archive or disk image into a folder, start it in an emulator, checksums and more.</p></div>
-      <div><h3>Pictures too</h3><p>F3 shows IFF (even HAM), PNG, GIF and BMP pictures right in the window, with the Amiga's pixel shape. (Windows and Linux.)</p></div>
+      <div><h3>Rename by pattern</h3><p>Shift-F6 renames many at once: <code>#?.mod</code> to <code>mod.#?</code>, or number them as <code>Disk%2n.adf</code>. Icons go along.</p></div>
+      <div><h3>Find, compare, pack</h3><p>Find files by name or text, even inside disk images. Compare two folders. Pack files into a new <code>.lha</code>.</p></div>
+      <div><h3>Sort by any column</h3><p>Click Name, Size or Date to sort by it; click again to reverse the order.</p></div>
+      <div><h3>Keeps up by itself</h3><p>Panels refresh when files change, and the drives list updates when a disk or stick comes or goes.</p></div>
+      <div><h3>Nothing lost by mistake</h3><p>Deleted files go to the Recycle Bin or Trash. DiskPilot tells you when a new version is out, and About shows what's new.</p></div>
+      <div><h3>Your colours</h3><p>Workbench, Dark, Light, Blue and Plain everywhere; on the PC also Workbench 1.3 and MagicWB. Any window font size.</p></div>
       <div><h3>Window or text</h3><p>Each PC download has a window version and a text version for a terminal. Same keys in both, and on the Amiga.</p></div>
+      <div><h3>Scriptable on the Amiga</h3><p>An ARexx port lets scripts change directories, select, copy, move and delete.</p></div>
+      <div><h3>Floppies, for real</h3><p>With a Greaseweazle, read Amiga floppies into <code>.adf</code> files and write them back. On the Amiga, read and write with the floppy drive.</p></div>
     </div>
   </div>
 </section>
