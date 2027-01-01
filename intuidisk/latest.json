@@ -1,10 +1,9 @@
 {
- "version": "1.7.1",
- "date": "2026-12-31",
+ "version": "1.8",
+ "date": "2027-01-01",
  "notes": [
-  "Fixed: a file name could become unreadable while the pointer was over it",
-  "The line under a list shows the full name of the selected file"
+  "Print text and AmigaGuide files from the viewer (F4, then Print or Ctrl+P), and Aminet readmes too"
  ],
- "sha256": "ecd4b7d91447e82fb8d0f1b955928b2a0471e94807278e9f57a7909eb94f263c",
- "size": 7110175
+ "sha256": "2c2b4a4c59cca2e5e263ccab91ecc00d6e299e6375b2b207449bf4506b63eb01",
+ "size": 7120882
 }
