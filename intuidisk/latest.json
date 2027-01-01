@@ -1,11 +1,14 @@
 {
- "version": "1.5",
+ "version": "1.6",
  "date": "2026-12-31",
  "notes": [
-  "New name: IntuiDisk. Settings from DiskFerry and DiskFerret carry over",
-  "Finds new versions and updates itself (Help > Check for updates)",
-  "Ways to get in touch or buy me a coffee, in the Help menu and the About window"
+  "Find files by name or by the words in them, even inside disk images and archives (Ctrl+F)",
+  "Start a disk image in WinUAE (Ctrl+E)",
+  "Bookmarks for the folders and images you open most (Ctrl+D)",
+  "Double-clicking a module, an Amiga picture or an icon opens it in IntuiDisk",
+  "Fixed: typing a name in a list to jump to it could close the program",
+  "Fixed: Alt+Left and Alt+Right left the File menu highlighted"
  ],
- "sha256": "a4364d8387b8fab31d3fd29a95e0276a88549ef47b2320dfa329c0ffdca683e9",
- "size": 7062276
+ "sha256": "c1058a24f91f89900e7c7808810e6104ef61fe1a282873d96d26cfb02400c27e",
+ "size": 7097799
 }
