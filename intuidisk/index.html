@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-01PCV1FC2H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-01PCV1FC2H');
+  // How often people download it
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-app]');
+    if (a) gtag('event', 'app_download', {app: 'IntuiDisk', platform: a.dataset.app});
+  });
+</script>
+<title>IntuiDisk</title>
+<meta name="description" content="A free Windows program that copies files into and out of Amiga disk images: ADF, ADZ, DMS, HDF, LHA, RP9, ISO, SCP and more.">
+<link rel="canonical" href="https://prdamrican.github.io/distribution/intuidisk/">
+<link rel="icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IntuiDisk">
+<meta property="og:title" content="IntuiDisk: get files into and out of Amiga disk images">
+<meta property="og:description" content="Free for Windows. Opens ADF, ADZ, DMS, HDF, LHA, RP9, ISO and SCP like folders, searches Aminet, and shows Amiga pictures.">
+<meta property="og:url" content="https://prdamrican.github.io/distribution/intuidisk/">
+<meta property="og:image" content="https://prdamrican.github.io/distribution/intuidisk/facebook-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A ferret peeking over a blue floppy disk labeled IntuiDisk: files into and out of Amiga disk images">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2f66c9">
+<style>
+@font-face{font-family:Kalam;font-weight:700;font-display:swap;src:url(fonts/kalam-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Atkinson;font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2")}
+:root{--disk:#2f66c9;--edge:#12305f;--air:#e6eefb;--label:#fff;--rule:#bccfee;--band:#c24a43;--ink:#1c2233;--soft:#47506a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--air);color:var(--ink);font:400 1.125rem/1.6 Atkinson,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:#1d4fa8}
+a:focus-visible{outline:3px solid var(--band);outline-offset:3px;border-radius:3px}
+img{display:block;max-width:100%;height:auto}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+nav ul{display:flex;gap:6px 26px;flex-wrap:wrap;list-style:none;padding:20px 0 0}
+nav a{color:var(--edge);text-underline-offset:4px}
+.ferret{position:absolute;z-index:2;overflow:visible}
+.disk{position:relative;background:var(--disk);border:5px solid var(--edge);border-radius:14px}
+.disk:before{content:"";position:absolute;right:-5px;top:-5px;width:46px;height:46px;background:linear-gradient(to top right,var(--disk) calc(50% - 2.5px),var(--edge) calc(50% - 2.5px),var(--edge) calc(50% + 2.5px),var(--air) calc(50% + 2.5px))}
+.shutter{position:absolute;top:0;background:#d3dae5;border:solid var(--edge);border-width:0 4px 4px}
+.shutter:after{content:"";position:absolute;right:16%;top:16%;bottom:16%;width:17%;background:var(--edge);border-radius:3px}
+.label{position:relative;background:var(--label);border-radius:8px;border-top:22px solid var(--band)}
+h1{font-family:Kalam,cursive;font-weight:700;color:var(--edge)}
+.hero{padding-top:132px}
+.ferret{width:250px;right:11%;top:-143px}
+.hero .disk{padding:118px clamp(14px,5vw,64px) 0}
+.hero .shutter{left:clamp(14px,5vw,64px);width:min(42%,420px);height:84px}
+.hero .label{padding:30px clamp(18px,4vw,52px) 40px;border-radius:8px 8px 0 0}
+h1{font-size:clamp(3.4rem,11vw,7rem);line-height:.95;padding-bottom:.06em;border-bottom:2px solid var(--rule)}
+.tag{font-size:clamp(1.35rem,3.2vw,2rem);line-height:1.25;font-weight:700;padding:18px 0;border-bottom:2px solid var(--rule);text-wrap:balance}
+.start{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px 48px;padding-top:24px;align-items:start}
+.get{display:block;background:var(--band);color:#fff;text-decoration:none;text-align:center;font-weight:700;font-size:1.3rem;padding:15px 24px;border-radius:8px}
+.get:hover{background:#a53a34}
+.get:focus-visible{outline-color:var(--edge)}
+.small{font-size:1rem;color:var(--soft);margin-top:10px}
+.phone{display:none}
+main section{padding-top:84px}
+h2{font-size:clamp(1.7rem,3.8vw,2.4rem);line-height:1.15;color:var(--edge);margin-bottom:16px;text-wrap:balance}
+p{max-width:38em}
+p+p{margin-top:12px}
+.shot{border:4px solid var(--edge);border-radius:8px;background:#fff}
+figcaption{font-size:1rem;color:var(--soft);margin-top:10px}
+.main{margin-top:56px}
+.scroll{overflow-x:auto;margin-top:26px;background:var(--label);border-radius:8px;border-top:14px solid var(--band);padding:8px clamp(14px,3vw,34px) 14px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:11px 20px 11px 0;border-bottom:2px solid var(--rule);vertical-align:top}
+tbody tr:last-child>*{border-bottom:0}
+tbody th{white-space:nowrap}
+td:last-child{padding-right:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:30px 60px;align-items:center}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:26px 60px;margin-top:26px}
+dt{font-weight:700;font-size:1.2rem;color:var(--edge)}
+dd{margin:4px 0 0;max-width:34em}
+ol{padding-left:1.3em} ol li+li{margin-top:8px}
+kbd{font:700 .95em Atkinson,sans-serif;background:#fff;border:2px solid var(--rule);border-radius:5px;padding:0 6px}
+.top{align-items:start}
+footer{background:var(--edge);color:#e4ebf8;margin-top:96px;padding:44px 0 56px}
+footer a{color:#fff}
+footer .two{align-items:start}
+footer h2{color:#fff;font-size:1.5rem;margin-bottom:8px}
+@media (max-width:760px){
+  .start,.two{grid-template-columns:1fr}
+  .hero{padding-top:88px}
+  .ferret{width:170px;right:9%;top:-98px}
+  .hero .disk{padding-top:84px}
+  .hero .shutter{height:56px;width:36%}
+  main section{padding-top:64px}
+}
+@media (max-width:560px){
+  thead{display:none}
+  tr,tbody th,td{display:block;border:0;padding:0}
+  tr{padding:12px 0;border-bottom:2px solid var(--rule)}
+  tbody tr:last-child{border:0}
+}
+@media (pointer:coarse) and (max-width:760px){.phone{display:block}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="w">
+    <nav aria-label="Sections"><ul>
+      <li><a href="#formats">Formats</a></li><li><a href="#features">Features</a></li><li><a href="#install">Install</a></li><li><a href="#contact">Contact</a></li>
+    </ul></nav>
+    <div class="hero">
+      <div class="disk">
+        <svg class="ferret" viewBox="0 0 256 174" role="img" aria-label="A ferret holding on to the top edge of the floppy disk"><defs><linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a8df0"/><stop offset="1" stop-color="#1f55b5"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b88c"/><stop offset=".55" stop-color="#f4e4c8"/><stop offset="1" stop-color="#fff6e6"/></linearGradient><clipPath id="c"><rect width="256" height="146"/></clipPath></defs><g clip-path="url(#c)"><g stroke="#3a2417" stroke-width="7"><circle cx="66" cy="44" r="23" fill="#8a5d3f"/><circle cx="190" cy="44" r="23" fill="#8a5d3f"/></g><circle cx="67" cy="47" r="11" fill="#f2b6a4"/><circle cx="189" cy="47" r="11" fill="#f2b6a4"/><path d="M128 18 C186 18 212 54 208 92 C204 130 170 152 128 152 C86 152 52 130 48 92 C44 54 70 18 128 18 Z" fill="url(#f)" stroke="#3a2417" stroke-width="7"/><path d="M58 84 C60 62 88 56 106 68 C118 76 138 76 150 68 C168 56 196 62 198 84 C199 104 176 114 158 104 C146 97 140 92 128 92 C116 92 110 97 98 104 C80 114 57 104 58 84 Z" fill="#5a3a27"/><circle cx="88" cy="84" r="13" fill="#160d08"/><circle cx="168" cy="84" r="13" fill="#160d08"/><circle cx="92.500" cy="79" r="4.800" fill="#fff"/><circle cx="172.500" cy="79" r="4.800" fill="#fff"/><path d="M115 106 C115 99 141 99 141 106 C141 115 133 120 128 120 C123 120 115 115 115 106 Z" fill="#e8837c" stroke="#3a2417" stroke-width="4"/><path d="M128 121 V128 M128 128 C122 137 111 135 108 129 M128 128 C134 137 145 135 148 129" fill="none" stroke="#3a2417" stroke-width="5" stroke-linecap="round"/><path d="M70 112 L38 106 M71 121 L41 124 M186 112 L218 106 M185 121 L215 124" stroke="#3a2417" stroke-width="3.500" stroke-linecap="round"/></g><g stroke="#3a2417" stroke-width="6" fill="#6b4630" stroke-linejoin="round"><path d="M52 138 C52 126 84 126 84 140 V160 C84 172 52 172 52 160 Z"/><path d="M172 138 C172 126 204 126 204 140 V160 C204 172 172 172 172 160 Z"/></g><path d="M63 158 V167 M73 158 V167 M183 158 V167 M193 158 V167" stroke="#2a180e" stroke-width="4" stroke-linecap="round"/></svg>
+        <div class="shutter"></div>
+        <div class="label">
+          <h1>IntuiDisk</h1>
+          <p class="tag">Gets files into and out of Amiga disk images</p>
+          <div class="start">
+            <p>Open a floppy image, a hard disk image or an archive like a folder, then copy files either way.
+              Your PC is on one side and the Amiga disk is on the other.</p>
+            <div>
+              <a class="get" data-app="windows" href="IntuiDisk.zip" download>Download for Windows</a>
+              <p class="small">Version <span id="version">1.5</span>. Free, for Windows 10 and 11.</p>
+              <p class="small phone">IntuiDisk runs on a Windows PC. Open this page there to download it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="w">
+  <figure class="main">
+    <a href="screenshot-main.png"><picture><source media="(max-width:560px)" srcset="screenshot-phone.png" width="786" height="430"><img class="shot" src="screenshot-main.png" width="1850" height="706"
+      alt="IntuiDisk with three columns: a folder list, a PC folder of Amiga disk images, and the files inside Letters.adf with their dates, protection bits and notes."></picture></a>
+    <figcaption>A floppy image, opened like any other folder.</figcaption>
+  </figure>
+
+  <section id="formats">
+    <h2>The formats it opens</h2>
+    <p>Images inside other images open too, such as the floppies in an Amiga Forever package.</p>
+    <div class="scroll"><table>
+      <thead><tr><th>File</th><th>What it is</th><th>What you can do</th></tr></thead>
+      <tbody>
+        <tr><th>.adf, .adz</th><td>Floppy disks, plain or compressed</td><td>Read and change</td></tr>
+        <tr><th>.hdf, .hdz</th><td>Hard disks, with or without partitions</td><td>Read and change OFS and FFS; read PFS3</td></tr>
+        <tr><th>.dms</th><td>Packed floppies, even with a password</td><td>Read, or convert to ADF</td></tr>
+        <tr><th>.scp</th><td>Flux images of AmigaDOS floppies</td><td>Read and change</td></tr>
+        <tr><th>.lha, .lzh</th><td>Archives</td><td>Read and change</td></tr>
+        <tr><th>.rp9, .rp-image</th><td>Amiga Forever packages</td><td>Read and change, including the disks inside</td></tr>
+        <tr><th>.iso</th><td>CDs, such as CD32 and CDTV</td><td>Read and change</td></tr>
+        <tr><th>.uae</th><td>WinUAE configurations</td><td>Open the drives they use</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Look before you copy</h2>
+      <p>Press <kbd>F4</kbd> on a file to see it right where it is, without copying it out first.
+        IFF pictures (HAM and extra half-brite too), Workbench icons, text and AmigaGuide all open, and modules and 8SVX samples play.</p>
+      <p>Found a picture worth keeping? Save it as a PNG.</p>
+    </div>
+    <figure>
+      <img class="shot" src="screenshot-picture.png" width="676" height="660" alt="The viewer in dark mode, showing a 320 by 256 IFF picture of the IntuiDisk ferret at sunset, with Previous, Next, Save as PNG and Close buttons.">
+      <figcaption>A 32-color IFF picture on a floppy image, in dark mode.</figcaption>
+    </figure>
+  </section>
+
+  <section id="features">
+    <h2>What else it does</h2>
+    <dl>
+      <div><dt>Searches Aminet</dt><dd>Find a program, read about it, and copy it straight onto a disk image.</dd></div>
+      <div><dt>Converts images</dt><dd>Between ADF, ADZ and SCP, from DMS to any of those, and between HDF and HDZ.</dd></div>
+      <div><dt>Makes new disks</dt><dd>Blank floppies, hard disks, archives and CD images. Floppies can be made bootable.</dd></div>
+      <div><dt>Drags and drops</dt><dd>Between the two sides, or to and from Windows Explorer.</dd></div>
+      <div><dt>Keeps Amiga details</dt><dd>Protection bits, file notes and dates stay with your files from one Amiga disk to another.</dd></div>
+      <div><dt>Backs up first</dt><dd>Before it changes an image for the first time, it makes a copy next to it (for images up to 256 MB).</dd></div>
+      <div><dt>Goes dark</dt><dd>Follows your Windows setting, or stays how you set it.</dd></div>
+      <div><dt>Works from the command line</dt><dd><b>intuidisk-cli.exe</b> does the same jobs in scripts.</dd></div>
+    </dl>
+  </section>
+
+  <section id="install" class="two top">
+    <div>
+      <h2>Install it</h2>
+      <ol>
+        <li>Unzip <b>IntuiDisk.zip</b> into a folder of your own.</li>
+        <li>Run <b>IntuiDisk.exe</b>. There is no installer.</li>
+      </ol>
+      <p style="margin-top:16px">It looks for a new version once a day and offers to update itself. You can turn that off in the Help menu.</p>
+    </div>
+    <div>
+      <h2>If Windows warns you</h2>
+      <p>Windows may say “Windows protected your PC”, because IntuiDisk isn't signed with a paid certificate.
+        Click <b>More info</b>, then <b>Run anyway</b>.</p>
+      <p>That message doesn't mean a virus was found. If your antivirus says it <i>did</i> find one, don't run the file, and write to us.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="w two">
+    <div>
+      <h2>Questions or ideas?</h2>
+      <p>Write to <a href="mailto:support@cbnlogger.com?subject=%5BIntuiDisk%5D%20">support@cbnlogger.com</a> with “IntuiDisk” in the subject.</p>
+      <p>If you like it, you can <a href="https://ko-fi.com/w1atb">buy me a coffee</a>.</p>
+    </div>
+    <div>
+      <p>© 2026 Aaron Bond. IntuiDisk is free to use by anybody.</p>
+      <p>Using a real Amiga, or Linux? See <a href="../diskpilot/">DiskPilot</a>, a file manager for Amiga, Windows and Linux.</p>
+      <p>Amiga and other product names belong to their owners. IntuiDisk is not connected with them.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

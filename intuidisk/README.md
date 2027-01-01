@@ -7,6 +7,8 @@ Copies files into and out of Amiga disk images on Windows 10 and 11. Free to use
 Opens `.adf`, `.adz`, `.dms`, `.hdf`, `.hdz`, `.lha`, `.rp9`, `.rp-image`, `.iso`, `.scp` and `.uae` like folders.
 It also searches Aminet, shows Amiga pictures and text, plays modules, and converts between image formats.
 
+Web page: **https://prdamrican.github.io/distribution/intuidisk/**
+
 ## Installing
 
 Unzip it into a folder of your own and run `IntuiDisk.exe`. There is no installer. After that, it offers new versions itself.
