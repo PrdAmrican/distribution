@@ -1,9 +1,9 @@
 {
- "version": "1.6.1",
+ "version": "1.6.2",
  "date": "2026-12-31",
  "notes": [
-  "Right-click a folder in the list on the left to make a new folder inside it"
+  "Right-click in a folder, or on one in the list on the left, to make a new image there"
  ],
- "sha256": "018a0d46e397a989214e17a2166482366afd3864a24ce9118875a4317897182d",
- "size": 7101462
+ "sha256": "5b86fce9e56f85a2ecb7ddf7b1c7dce8751ce8e4b4c9dff98afe448e44682945",
+ "size": 7101997
 }
