@@ -2,7 +2,7 @@
 
 Copies files into and out of Amiga disk images on Windows 10 and 11. Free to use.
 
-**[Download IntuiDisk 1.6](https://github.com/PrdAmrican/distribution/raw/main/intuidisk/IntuiDisk.zip)**
+**[Download IntuiDisk 1.6.1](https://github.com/PrdAmrican/distribution/raw/main/intuidisk/IntuiDisk.zip)**
 
 Opens `.adf`, `.adz`, `.dms`, `.hdf`, `.hdz`, `.lha`, `.rp9`, `.rp-image`, `.iso`, `.scp` and `.uae` like folders.
 It also searches Aminet, shows Amiga pictures and text, plays modules, and converts between image formats.
@@ -16,14 +16,9 @@ Unzip it into a folder of your own and run `IntuiDisk.exe`. There is no installe
 Windows may say "Windows protected your PC" because IntuiDisk isn't signed with a paid
 certificate: click **More info**, then **Run anyway**. It doesn't mean a virus was found.
 
-## What's new in 1.6
+## What's new in 1.6.1
 
-- Find files by name or by the words in them, even inside disk images and archives (Ctrl+F)
-- Start a disk image in WinUAE (Ctrl+E)
-- Bookmarks for the folders and images you open most (Ctrl+D)
-- Double-clicking a module, an Amiga picture or an icon opens it in IntuiDisk
-- Fixed: typing a name in a list to jump to it could close the program
-- Fixed: Alt+Left and Alt+Right left the File menu highlighted
+- Right-click a folder in the list on the left to make a new folder inside it
 
 ## Contact
 
