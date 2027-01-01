@@ -1,10 +1,9 @@
 {
- "version": "2.0",
+ "version": "2.1",
  "date": "2027-01-01",
  "notes": [
-  "F11 compares the two sides, subfolders and disk images included, and copies the differences either way",
-  "The path above each list works as in Explorer: click a step to go there, or an arrow for the folders inside it. Click the empty part to type"
+  "Right-click a WinUAE configuration or any other text file on the PC and choose \"Edit as text\" to open it in your text editor (Shift+F4)"
  ],
- "sha256": "f33f08a7223e2ec4e73aa574199ae3426433d8f7a4b21986a210cabb066bb7e2",
- "size": 7195495
+ "sha256": "56671b5d2668711aff58f86fd88b2218ad310305042d2d2a8517948a6197fa56",
+ "size": 7198565
 }
