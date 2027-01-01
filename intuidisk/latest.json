@@ -1,9 +1,9 @@
 {
- "version": "1.8",
+ "version": "1.8.1",
  "date": "2027-01-01",
  "notes": [
-  "Print text and AmigaGuide files from the viewer (F4, then Print or Ctrl+P), and Aminet readmes too"
+  "A Type column in the lists. Click its title to sort by type, and again to reverse"
  ],
- "sha256": "2c2b4a4c59cca2e5e263ccab91ecc00d6e299e6375b2b207449bf4506b63eb01",
- "size": 7120882
+ "sha256": "a3563013d6a09c32dc4b3e3c586b86b22c731a939270e891818bd0a576e10741",
+ "size": 7121820
 }
