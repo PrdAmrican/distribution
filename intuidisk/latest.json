@@ -1,9 +1,10 @@
 {
- "version": "1.8.2",
+ "version": "1.9",
  "date": "2027-01-01",
  "notes": [
-  "Renaming a file selects its name without the extension, as Explorer does"
+  "Text opens in a window over the side it came from, and stays open while you work. Each side can have one, to read two texts next to each other",
+  "Pictures, sounds and Aminet readmes open over their side as well"
  ],
- "sha256": "58b773cd50f3242f4222a7466fab9f56c42d4998c0be715fa0277122d52b91a4",
- "size": 7123235
+ "sha256": "ffe8d580a58471c7cc14bb4c3731087044ab85a3d9f80da580af8747b73d8a46",
+ "size": 7132308
 }
