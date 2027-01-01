@@ -1,11 +1,10 @@
 {
- "version": "1.7",
+ "version": "1.7.1",
  "date": "2026-12-31",
  "notes": [
-  "Workbench 1.3 and Workbench 3.x looks, under Options > Theme",
-  "Tells you when a bootable floppy would not start on Kickstart 1.3, and offers the format that does",
-  "Remembers whether you want the Fast File System on new floppies"
+  "Fixed: a file name could become unreadable while the pointer was over it",
+  "The line under a list shows the full name of the selected file"
  ],
- "sha256": "95c07e1f97c4100a70a085f2e8f852ea9859950de9275befefdca480b75ffa83",
- "size": 7106612
+ "sha256": "ecd4b7d91447e82fb8d0f1b955928b2a0471e94807278e9f57a7909eb94f263c",
+ "size": 7110175
 }
