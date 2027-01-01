@@ -1,10 +1,9 @@
 {
- "version": "1.9",
+ "version": "1.9.1",
  "date": "2027-01-01",
  "notes": [
-  "Text opens in a window over the side it came from, and stays open while you work. Each side can have one, to read two texts next to each other",
-  "Pictures, sounds and Aminet readmes open over their side as well"
+  "Pasting a file into the folder it came from makes \"Copy of\" it, on the PC and inside disk images"
  ],
- "sha256": "ffe8d580a58471c7cc14bb4c3731087044ab85a3d9f80da580af8747b73d8a46",
- "size": 7132308
+ "sha256": "171fd34ca32cd8fdeff6741f618fd7f585b969d01c02e8deb9748a25bbb51adb",
+ "size": 7137762
 }
