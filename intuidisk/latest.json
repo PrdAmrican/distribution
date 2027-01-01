@@ -1,9 +1,10 @@
 {
- "version": "1.9.1",
+ "version": "1.9.2",
  "date": "2027-01-01",
  "notes": [
-  "Pasting a file into the folder it came from makes \"Copy of\" it, on the PC and inside disk images"
+  "Right-click a USB or other removable drive to eject it",
+  "Drives appear and disappear in the lists as they are plugged in and taken out"
  ],
- "sha256": "171fd34ca32cd8fdeff6741f618fd7f585b969d01c02e8deb9748a25bbb51adb",
- "size": 7137762
+ "sha256": "8f438d368c8a8e29d8bfbb44f36443219d6e92769abd612625f0f6877c261341",
+ "size": 7148443
 }
