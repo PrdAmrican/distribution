@@ -1,9 +1,9 @@
 {
- "version": "1.8.1",
+ "version": "1.8.2",
  "date": "2027-01-01",
  "notes": [
-  "A Type column in the lists. Click its title to sort by type, and again to reverse"
+  "Renaming a file selects its name without the extension, as Explorer does"
  ],
- "sha256": "a3563013d6a09c32dc4b3e3c586b86b22c731a939270e891818bd0a576e10741",
- "size": 7121820
+ "sha256": "58b773cd50f3242f4222a7466fab9f56c42d4998c0be715fa0277122d52b91a4",
+ "size": 7123235
 }
