@@ -1,9 +1,11 @@
 {
- "version": "1.6.2",
+ "version": "1.7",
  "date": "2026-12-31",
  "notes": [
-  "Right-click in a folder, or on one in the list on the left, to make a new image there"
+  "Workbench 1.3 and Workbench 3.x looks, under Options > Theme",
+  "Tells you when a bootable floppy would not start on Kickstart 1.3, and offers the format that does",
+  "Remembers whether you want the Fast File System on new floppies"
  ],
- "sha256": "5b86fce9e56f85a2ecb7ddf7b1c7dce8751ce8e4b4c9dff98afe448e44682945",
- "size": 7101997
+ "sha256": "95c07e1f97c4100a70a085f2e8f852ea9859950de9275befefdca480b75ffa83",
+ "size": 7106612
 }

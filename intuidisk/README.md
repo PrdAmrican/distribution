@@ -2,7 +2,7 @@
 
 Copies files into and out of Amiga disk images on Windows 10 and 11. Free to use.
 
-**[Download IntuiDisk 1.6.2](https://github.com/PrdAmrican/distribution/raw/main/intuidisk/IntuiDisk.zip)**
+**[Download IntuiDisk 1.7](https://github.com/PrdAmrican/distribution/raw/main/intuidisk/IntuiDisk.zip)**
 
 Opens `.adf`, `.adz`, `.dms`, `.hdf`, `.hdz`, `.lha`, `.rp9`, `.rp-image`, `.iso`, `.scp` and `.uae` like folders.
 It also searches Aminet, shows Amiga pictures and text, plays modules, and converts between image formats.
@@ -16,9 +16,11 @@ Unzip it into a folder of your own and run `IntuiDisk.exe`. There is no installe
 Windows may say "Windows protected your PC" because IntuiDisk isn't signed with a paid
 certificate: click **More info**, then **Run anyway**. It doesn't mean a virus was found.
 
-## What's new in 1.6.2
+## What's new in 1.7
 
-- Right-click in a folder, or on one in the list on the left, to make a new image there
+- Workbench 1.3 and Workbench 3.x looks, under Options > Theme
+- Tells you when a bootable floppy would not start on Kickstart 1.3, and offers the format that does
+- Remembers whether you want the Fast File System on new floppies
 
 ## Contact
 

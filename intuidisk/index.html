@@ -85,12 +85,13 @@ dd{margin:4px 0 0;max-width:34em}
 ol{padding-left:1.3em} ol li+li{margin-top:8px}
 kbd{font:700 .95em Atkinson,sans-serif;background:#fff;border:2px solid var(--rule);border-radius:5px;padding:0 6px}
 .top{align-items:start}
+.looks{margin-top:26px;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 36px}
 footer{background:var(--edge);color:#e4ebf8;margin-top:96px;padding:44px 0 56px}
 footer a{color:#fff}
 footer .two{align-items:start}
 footer h2{color:#fff;font-size:1.5rem;margin-bottom:8px}
 @media (max-width:760px){
-  .start,.two{grid-template-columns:1fr}
+  .start,.two,.looks{grid-template-columns:1fr}
   .hero{padding-top:88px}
   .ferret{width:170px;right:9%;top:-98px}
   .hero .disk{padding-top:84px}
@@ -125,7 +126,7 @@ footer h2{color:#fff;font-size:1.5rem;margin-bottom:8px}
               Your PC is on one side and the Amiga disk is on the other.</p>
             <div>
               <a class="get" data-app="windows" href="IntuiDisk.zip" download>Download for Windows</a>
-              <p class="small">Version <span id="version">1.6.2</span>. Free, for Windows 10 and 11.</p>
+              <p class="small">Version <span id="version">1.7</span>. Free, for Windows 10 and 11.</p>
               <p class="small phone">IntuiDisk runs on a Windows PC. Open this page there to download it.</p>
             </div>
           </div>
@@ -173,6 +174,21 @@ footer h2{color:#fff;font-size:1.5rem;margin-bottom:8px}
     </figure>
   </section>
 
+  <section>
+    <h2>Dressed for the occasion</h2>
+    <p>Besides light and dark, IntuiDisk can wear the colors of Workbench 1.3 or Workbench 3.x. Pick one under Options, Theme.</p>
+    <div class="two top looks">
+      <figure>
+        <a href="screenshot-wb13.png"><img class="shot" src="screenshot-wb13.png" width="1590" height="712" alt="IntuiDisk in Workbench 1.3 colors: white on blue, with the selected file in orange."></a>
+        <figcaption>Workbench 1.3</figcaption>
+      </figure>
+      <figure>
+        <a href="screenshot-wb3x.png"><img class="shot" src="screenshot-wb3x.png" width="1590" height="712" alt="IntuiDisk in Workbench 3.x colors: black on grey with raised buttons, and the selected file in blue."></a>
+        <figcaption>Workbench 3.x</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section id="features">
     <h2>What else it does</h2>
     <dl>
@@ -180,11 +196,10 @@ footer h2{color:#fff;font-size:1.5rem;margin-bottom:8px}
       <div><dt>Starts disks in WinUAE</dt><dd>One key puts the selected floppies, hard disk or CD into the emulator.</dd></div>
       <div><dt>Searches Aminet</dt><dd>Find a program, read about it, and copy it straight onto a disk image.</dd></div>
       <div><dt>Converts images</dt><dd>Between ADF, ADZ and SCP, from DMS to any of those, and between HDF and HDZ.</dd></div>
-      <div><dt>Makes new disks</dt><dd>Blank floppies, hard disks, archives and CD images. Floppies can be made bootable.</dd></div>
+      <div><dt>Makes new disks</dt><dd>Blank floppies, hard disks, archives and CD images. Floppies can be made bootable, for Kickstart 1.3 too.</dd></div>
       <div><dt>Drags and drops</dt><dd>Between the two sides, or to and from Windows Explorer.</dd></div>
       <div><dt>Keeps Amiga details</dt><dd>Protection bits, file notes and dates stay with your files from one Amiga disk to another.</dd></div>
       <div><dt>Backs up first</dt><dd>Before it changes an image for the first time, it makes a copy next to it (for images up to 256 MB).</dd></div>
-      <div><dt>Goes dark</dt><dd>Follows your Windows setting, or stays how you set it.</dd></div>
       <div><dt>Remembers places</dt><dd>Bookmark the folders and images you open most.</dd></div>
       <div><dt>Works from the command line</dt><dd><b>intuidisk-cli.exe</b> does the same jobs in scripts.</dd></div>
     </dl>
