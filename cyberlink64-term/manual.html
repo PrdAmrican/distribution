@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-01PCV1FC2H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-01PCV1FC2H');
+  // Which download people take
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-app]');
+    if (a) gtag('event', 'app_download', {app: 'CyberLink64 Term', platform: a.dataset.app});
+  });
+</script>
+<title>CyberLink64 Term manual</title>
+<meta name="description" content="How to use CyberLink64 Term: keys, dialling directory, file transfers, scrollback, capture and options.">
+<link rel="canonical" href="https://prdamrican.github.io/distribution/cyberlink64-term/manual.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CyberLink64 Term">
+<meta property="og:title" content="CyberLink64 Term manual">
+<meta property="og:description" content="How to use CyberLink64 Term: keys, dialling directory, file transfers, scrollback, capture and options.">
+<meta property="og:url" content="https://prdamrican.github.io/distribution/cyberlink64-term/manual.html">
+<meta property="og:image" content="https://prdamrican.github.io/distribution/cyberlink64-term/facebook-preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The CyberLink64 Term title screen: CYBERLINK 64 TERM in block letters on a black C64 screen with a blue border.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#352879">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#352879;--deep:#2a1f66;--edge:#6c5eb5;--ink:#eeeaff;--soft:#c9c2f5;--cyan:#70a4b2;--lblue:#a99df0;--yellow:#f0d070}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.6 system-ui,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,.bar,.btn,.mono{font-family:VT323,ui-monospace,Menlo,Consolas,monospace;font-weight:400}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--yellow)}
+a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+
+.bar{background:var(--deep);border-bottom:3px solid var(--edge);position:sticky;top:0;z-index:5;font-size:1.35rem}
+.bar .w{display:flex;align-items:center;gap:24px;height:48px;overflow-x:auto;white-space:nowrap}
+.bar b{font-weight:400;margin-right:auto;color:var(--cyan);letter-spacing:.03em}
+.bar a{color:var(--ink);text-decoration:none}
+.bar a:hover{background:var(--ink);color:var(--deep)}
+
+.top{padding:52px 0 60px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 44px;align-items:center}
+h1{font-size:clamp(2.5rem,9vw,5.6rem);line-height:.95;overflow-wrap:anywhere;color:var(--cyan);letter-spacing:.02em}
+h1 span{color:var(--lblue)}
+.tag{font:400 clamp(1.5rem,3vw,2rem)/1.2 VT323,monospace;margin:16px 0 14px;color:var(--ink)}
+.lead{max-width:32em;color:var(--soft)}
+.shot{border:3px solid var(--edge);background:#000;image-rendering:pixelated}
+.cap{font-size:.9rem;color:var(--soft);margin-top:8px}
+
+.go{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 12px}
+.btn{display:inline-flex;flex-direction:column;background:var(--lblue);color:#1f1650;text-decoration:none;padding:8px 18px 7px;
+  border:2px solid;border-color:#d6d0fa #6a5fd0 #6a5fd0 #d6d0fa;font-size:1.5rem;line-height:1.1}
+.btn small{font:400 .95rem/1.3 system-ui,sans-serif;opacity:.85}
+.btn:hover{background:var(--yellow)}
+.btn:active{border-color:#6a5fd0 #d6d0fa #d6d0fa #6a5fd0}
+.ver{font-size:.95rem;color:var(--soft)}
+.ver a{color:inherit}
+.phone{display:none;margin-top:12px;font-size:.95rem}
+
+.band{background:var(--deep);border-block:3px solid var(--edge);padding:56px 0}
+.more,.inst{padding:60px 0}
+h2{font-size:clamp(2rem,4vw,2.6rem);line-height:1.05;margin-bottom:14px;color:var(--cyan)}
+h3{font-size:1.55rem;line-height:1.1;margin-bottom:6px;padding-bottom:3px;border-bottom:2px solid var(--edge);color:var(--lblue)}
+p+p{margin-top:12px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:26px 38px;margin-top:22px}
+code,kbd{font:400 1.1em VT323,monospace;background:var(--deep);padding:0 6px;border:1px solid var(--edge);color:var(--ink)}
+.band code{background:var(--bg)}
+ul,ol{padding-left:1.25em}
+li+li{margin-top:5px}
+table{border-collapse:collapse;width:100%;margin-top:16px}
+th,td{border-bottom:1px solid var(--edge);padding:6px 10px;text-align:left;vertical-align:top}
+th{font:400 1.3rem VT323,monospace;color:var(--yellow)}
+.note{margin-top:26px;max-width:50em;font-size:.95rem;color:var(--soft)}
+
+footer{background:#000;color:#cfcfcf;padding:32px 0 44px;font-size:.95rem}
+footer a{color:#fff}
+footer p+p{margin-top:6px}
+
+.doc{padding:44px 0 64px;max-width:820px}
+.doc h1{font-size:clamp(2.3rem,7vw,3.8rem);margin-bottom:12px}
+.doc h2{margin-top:34px}
+.doc h3{margin-top:20px}
+.doc p,.doc ul,.doc ol,.doc table{margin-top:12px}
+.doc table{display:block;overflow-x:auto}
+
+@media (max-width:860px){.hero,.two{grid-template-columns:1fr}.top{padding-top:34px}}
+@media (pointer:coarse) and (max-width:700px){.phone{display:block}}
+@media (max-width:520px){.bar a:not(:first-of-type){display:none}}
+pre{background:var(--deep);border:1px solid var(--edge);padding:10px 14px;overflow-x:auto;margin-top:12px}
+pre code{background:none;border:0;padding:0}
+</style>
+</head>
+<body>
+<nav class="bar" aria-label="Sections">
+  <div class="w">
+    <b>CyberLink64 Term</b>
+    <a href="./#download">Download</a>
+    <a href="./#features">Features</a>
+    <a href="./#install">Install</a>
+    <a href="manual.html">Manual</a>
+  </div>
+</nav>
+<main class="w doc">
+<h1>CyberLink64 Term <span>manual</span></h1>
+<p>A PETSCII terminal for the Commodore 64, written in machine language. It
+was made to go with Connections64 BBS, and works with any PETSCII BBS. With
+Connections64 BBS it does more: the BBS recognises it, skips its questions,
+and file transfers start by themselves.</p>
+<p>It shares that BBS's serial driver and its XMODEM, Punter and ZMODEM code,
+so both ends of a transfer run the same routines.</p>
+<h2>What you need</h2>
+<ul>
+<li>A C64 with an ACIA at <strong>$DE00</strong>: the C64 Ultimate's modem emulation
+  (turn its modem emulation on in the Ultimate's settings, with the
+  ACIA at $DE00), a SwiftLink cartridge, or VICE's ACIA.</li>
+<li>An <strong>REU of 512 KB or more</strong> (the Ultimate has one: turn it on in
+  its settings). Transfers, the capture buffer and the scrollback
+  use it.</li>
+<li>A disk drive for downloads (any of 8 to 11).</li>
+</ul>
+<h2>Starting it</h2>
+<pre><code>LOAD"CYBERLINK.PRG",8
+RUN
+</code></pre>
+<p>(or mount <code>CyberLink64-Term.d64</code> on the Ultimate and run it from its file
+browser). The title screen shows
+for a few seconds (or until you press a key), then the list of keys.</p>
+<p>Settings and the dialling
+directory are kept in <code>cyberlink.cfg</code> on the drive CyberLink64 Term was
+loaded from. (Settings saved by earlier versions, as <code>uterm.cfg</code>, are
+read if there's no <code>cyberlink.cfg</code> yet.)</p>
+<h2>Trying it in VICE</h2>
+<p>Start VICE's x64sc with the <strong>ACIA</strong> switched on at <strong>$DE00</strong> and a
+<strong>512 KB REU</strong> (both are under the emulator's I/O extensions settings),
+attach <code>CyberLink64-Term.d64</code> as drive 8 and run it. To reach a BBS over
+the network, point VICE's ACIA at a modem emulator or a TCP bridge of your
+choice. To have files to upload, copy them onto a disk image with VICE's
+<code>c1541</code>:</p>
+<pre><code>c1541 mydisk.d64 -write myfile.prg myfile.prg
+</code></pre>
+<h2>Keys</h2>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>F1</strong></td>
+<td>Menu: hang up, scrollback, transfers, disk directory, DOS command, capture, options, quit</td>
+</tr>
+<tr>
+<td><strong>F2</strong></td>
+<td>Scrollback: look back at what has scrolled off the screen</td>
+</tr>
+<tr>
+<td><strong>F3</strong></td>
+<td>Receive a file (ZMODEM, XMODEM, Punter)</td>
+</tr>
+<tr>
+<td><strong>F5</strong></td>
+<td>Send a file (ZMODEM, XMODEM, XMODEM-1K, Punter)</td>
+</tr>
+<tr>
+<td><strong>F7</strong></td>
+<td>Dialling directory</td>
+</tr>
+<tr>
+<td><strong>RUN/STOP</strong></td>
+<td>Cancels a transfer (and is sent to the BBS otherwise)</td>
+</tr>
+<tr>
+<td>everything else</td>
+<td>goes to the BBS (or the modem, before you're connected)</td>
+</tr>
+</tbody>
+</table>
+<h2>Calling a BBS</h2>
+<ul>
+<li><strong>F7</strong> shows the dialling directory: 10 entries. Press a number to
+  dial it, <strong>A</strong> to dial an address you type, <strong>E</strong> to edit an entry
+  (name, then address like <code>bbs.example.com:6400</code>), <strong>H</strong> to hang up.</li>
+<li><strong>S</strong> saves the directory to a file and <strong>L</strong> loads one, so you can
+  keep several phone books, swap between them, or share one. RETURN at
+  the name gives <code>phonebook</code>; RETURN at the drive gives your download
+  drive. Saving over a file asks first, and loading asks before it
+  replaces your 10 entries (the loaded book then stays as your
+  directory). The file is plain SEQ text: a first line reading
+  <code>CyberLink64 directory</code>, then each entry's name and address on
+  lines of their own, empty entries as empty lines. You can write one
+  on a PC and copy it onto a disk with the disk tool.</li>
+<li>Or type modem commands yourself: <code>ATDT bbs.example.com:6400</code>.</li>
+<li>The C64 Ultimate's modem takes <code>host:port</code> addresses directly.</li>
+<li>With <strong>auto-redial</strong> on (options, <strong>9</strong>), a dial from the directory
+  that gets BUSY, NO ANSWER or NO CARRIER is tried again every 10
+  seconds, up to 99 times. Any key stops it.</li>
+</ul>
+<h2>The screen</h2>
+<ul>
+<li><strong>Status line</strong>: the bottom row shows whether you're online, how long
+  you've been on, the speed, and "cap" while capture is on. Turn it off
+  in the options (<strong>8</strong>) to give the BBS all 25 rows.</li>
+<li><strong>Scrollback</strong> (<strong>F2</strong>): everything that scrolls off the top, and
+  every screen the BBS clears, is kept in the REU: the last 1024 lines.
+  <strong>CRSR up/down</strong> moves a line, <strong>F1</strong> / <strong>F7</strong> a page, <strong>HOME</strong> goes
+  to the oldest line, <strong>CLR</strong> to the newest, and <strong>RETURN</strong> (or F2,
+  RUN/STOP) goes back. The BBS can keep sending meanwhile: what arrives
+  waits and shows when you come back.</li>
+<li><strong>Sounds</strong>: a chime when a call connects, a short tune when a
+  transfer finishes (a low one if it fails), two notes when the line
+  drops, and a ding when the BBS sends a bell (CTRL-G). Option <strong>0</strong>
+  turns them off.</li>
+</ul>
+<h2>With Connections64 BBS</h2>
+<p>(This part is for callers of a Connections64 BBS; the terminal works the
+same everywhere else.)</p>
+<p>When you connect, the BBS asks its usual quiet question; CyberLink64 Term
+answers with its ID, and the BBS:</p>
+<ul>
+<li>picks PETSCII and 40 columns for you: no terminal or width questions;</li>
+<li>uses ZMODEM for every transfer, without asking.</li>
+</ul>
+<p><strong>Downloading</strong>: in a file area press <strong>D</strong> and the file's number. The
+transfer starts by itself, and the file is saved on your download
+drive under its BBS name, as the right type (PRG, SEQ or USR).</p>
+<p><strong>Uploading</strong>: press <strong>U</strong>, give the name, type and description as
+usual. When the BBS is ready, CyberLink64 Term shows the files on your
+upload drive: type a number and it's sent.</p>
+<h2>With other BBSes</h2>
+<ul>
+<li><strong>Telnet</strong> BBSes work: CyberLink64 Term answers the telnet questions
+  a BBS asks when you connect (yes to binary, echo and
+  suppress-go-ahead, a polite no to the rest), hides telnet's control
+  bytes, and handles telnet's doubled <code>$FF</code> bytes in both directions,
+  so files with <code>$FF</code> bytes come through intact.</li>
+<li><strong>ZMODEM</strong> downloads start by themselves with any BBS that sends the
+  usual ZMODEM start; uploads too, when the BBS sends ZMODEM's "ready
+  to receive".</li>
+<li>For <strong>XMODEM</strong> and <strong>Punter</strong>, start the transfer on the BBS, then
+  press <strong>F3</strong> (receive) or <strong>F5</strong> (send) and choose the protocol.
+  XMODEM asks for a name and file type; Punter brings the type with it.</li>
+</ul>
+<h2>During a transfer</h2>
+<p>The screen shows the bytes so far. <strong>RUN/STOP</strong> cancels it: CyberLink
+64 Term tells the other end, then clears the line (it can take a few
+seconds for data already on its way to stop arriving) and goes back to
+the terminal. A file that won't fit on the drive is turned away before
+it's sent (ZMODEM) or isn't saved (XMODEM, Punter), and if the name is
+already on the disk you can replace it or give a new one.</p>
+<h2>The menu (F1)</h2>
+<ul>
+<li><strong>D</strong> dialling directory, <strong>H</strong> hang up, <strong>B</strong> scrollback (as F2)</li>
+<li><strong>R</strong> / <strong>S</strong> receive / send a file (as F3 / F5)</li>
+<li><strong>$</strong> a disk directory (any drive), <strong>@</strong> a DOS command (<code>s:oldfile</code>,
+  <code>n:newdisk,id</code>, <code>i</code>...)</li>
+<li><strong>C</strong> capture the session on or off: everything received goes into
+  the REU (up to 128 KB). <strong>W</strong> writes it to disk as a SEQ file,
+  <strong>E</strong> empties it.</li>
+<li><strong>A</strong> about: what CyberLink64 Term can do, its version, copyright
+  and contact address.</li>
+<li><strong>O</strong> options: download drive, upload drive, baud rate (2400 to
+  38400), screen, border and text colours, carrier detect (with it on,
+  a dropped line ends a transfer at once), <strong>8</strong> status line,
+  <strong>9</strong> auto-redial, <strong>0</strong> sounds. <strong>S</strong> saves them.</li>
+<li><strong>Q</strong> quit.</li>
+</ul>
+<h2>Not in this version</h2>
+<ul>
+<li>80 columns (it would need a software 80-column screen).</li>
+<li>ANSI screens: Connections64 BBS sends this terminal PETSCII. On other
+  BBSes, choose PETSCII or Commodore graphics.</li>
+</ul>
+<p class="cap"><a href="./">Back to the download page</a></p>
+</main>
+<footer>
+  <div class="w">
+    <p>CyberLink64 Term © Aaron Bond. Free to use.</p>
+    <p>Questions or ideas: <a href="mailto:cyberlink@qwkslva.com?subject=CyberLink64%20Term">cyberlink@qwkslva.com</a> · <a href="https://www.qwkslva.com/software.html">qwkslva.com/software</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
