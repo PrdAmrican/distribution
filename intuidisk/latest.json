@@ -1,10 +1,9 @@
 {
- "version": "1.9.2",
+ "version": "1.9.3",
  "date": "2027-01-01",
  "notes": [
-  "Right-click a USB or other removable drive to eject it",
-  "Drives appear and disappear in the lists as they are plugged in and taken out"
+  "Drives show their names, as in \"Windows (C:)\""
  ],
- "sha256": "8f438d368c8a8e29d8bfbb44f36443219d6e92769abd612625f0f6877c261341",
- "size": 7148443
+ "sha256": "45c1b25b38d21e383f886b34c2cfa4f5eafbe552fc3db674c69169a06d535fa4",
+ "size": 7152897
 }
